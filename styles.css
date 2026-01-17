@@ -1,0 +1,303 @@
+/*custom cursor start here*/
+
+/*custom cursor ends here*/
+
+/* full body start here */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: rgba(247, 247, 247, 1);
+  padding-top: 100px; /* Added padding to account for fixed nav */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+/* full body ends here */
+
+/* Main content area */
+.main-content {
+  flex: 1;
+}
+
+/* nav bar starts here */
+nav {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  
+  /*nav bar blur start here*/
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  padding: 20px;
+  /*nav bar blur ends here*/
+
+  /*gradient mask to blur the bottom start here*/
+  -webkit-mask-image: linear-gradient(to bottom, rgba(255, 255, 255, 1) 60%, rgba(255, 255, 255, 0.4) 100%);
+  mask-image: linear-gradient(to bottom, rgba(255, 255, 255, 1) 60%, rgba(255, 255, 255, 0.4) 100%);
+}
+
+ul.navbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 5px;
+  list-style: none;
+  border-radius: 15px;
+}
+
+li.brand {
+  font-size: 2rem;
+  font-weight: bold;
+  padding-left: 5px;
+  border-radius: 15px;
+  color: rgba(0, 0, 0, 0.7);
+  flex: 1;
+}
+
+li a {
+  color: rgba(0, 0, 0, 0.7);
+  text-decoration: none;
+  margin-left: 30px;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+li a:hover {
+  color: #594d07; /* gold on hover */
+}
+/* nav bar ends here */
+
+/*home section start here*/
+.home {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(25, 25, 112, 0.1), rgba(0, 128, 128, 0.1));
+  margin: 20px;
+  border-radius: 15px;
+}
+
+.home h1 {
+  font-size: 3rem;
+  color: rgba(0, 0, 0, 0.7);
+  text-align: center;
+}
+/*home section ends here*/
+
+/*my work start here*/
+.work-section {
+  text-align: center;
+  padding: 40px 20px;
+  margin: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.work-section h2 {
+  font-size: 2.5rem;
+  color: rgba(0, 0, 0, 0.7);
+  margin-bottom: 30px;
+}
+
+.work-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.work-item img {
+  width: 1200px;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  margin-bottom: 15px;
+  border: 3px solid rgba(204, 85, 0, 0.3);
+}
+
+.demo-link {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: rgba(204, 85, 0, 1);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+  font-size: 1.1rem;
+}
+
+.demo-link:hover {
+  background-color: rgba(255, 102, 0, 1);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+/*my work ends here*/
+
+/*about section start here*/
+.about {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px;
+  background: linear-gradient(135deg, rgba(204, 85, 0, 0.1), rgba(255, 102, 0, 0.1));
+  border-radius: 15px;
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  color: rgba(0, 0, 0, 0.7);
+}
+/*about section ends here*/
+
+/*footer section starts here*/
+footer {
+  background: linear-gradient(to right, rgba(25, 25, 112, 1), rgba(0, 128, 128, 1));
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  font-family: "Poppins", sans-serif;
+  margin-top: auto;
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.footer-content > div {
+  flex: 1;
+  min-width: 200px;
+  margin: 10px 0;
+}
+
+.footer-content a {
+  color: #f5f5dc;
+  text-decoration: none;
+  transition: color 0.3s ease-in-out;
+  margin: 0 5px;
+}
+
+.footer-content a:hover {
+  color: #ffcc66;
+}
+
+.subscribe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.subscribe input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  width: 100%;
+  max-width: 250px;
+}
+
+.subscribe button {
+  background: rgba(204, 85, 0, 1);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+  font-weight: bold;
+}
+
+.subscribe button:hover {
+  background: rgba(255, 102, 0, 1);
+}
+
+.brand-message {
+  font-style: italic;
+  font-size: 16px;
+  margin-top: 20px;
+  opacity: 0.9;
+  width: 100%;
+}
+
+.footer-content p {
+  margin: 8px 0;
+}
+
+.quick-links, .legal-links {
+  line-height: 1.8;
+}
+/*footer section ends here*/
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav {
+    height: auto;
+    padding: 15px;
+  }
+  
+  ul.navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  li.brand {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+  
+  li a {
+    margin-left: 0;
+    font-size: 1rem;
+  }
+  
+  .home h1 {
+    font-size: 2rem;
+  }
+  
+  .work-section h2,
+  .about h2 {
+    font-size: 1.8rem;
+  }
+  
+  .work-item img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+  
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  body {
+    padding-top: 150px; /* More padding for mobile nav */
+  }
+}

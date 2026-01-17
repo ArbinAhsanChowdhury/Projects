@@ -1,0 +1,505 @@
+/* General Styles */
+body {
+    scroll-behavior: smooth;
+    background-color: rgb(255, 255, 240);
+    font-family: Arial, sans-serif;
+}
+
+.d-flex {
+    display: flex;
+}
+
+/* nav-bar starts here */
+.nav-bar {
+    background-color: rgb(0, 0, 0);
+    color: whitesmoke;
+    height: 80px;
+    margin: 8px 15px 1px 15px;
+    border-radius: 25px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* gadgets starts here */
+.name {
+    border-radius: 25px;
+    width: 200px;
+    height: 80px;
+}
+
+.gadgets {
+    width: 200px;
+    height: 80px;
+    color: white;
+    padding-left: 65px;
+    padding-top: 27px;
+    border-radius: 25px;
+    transition: 500ms;
+    margin: 0;
+}
+
+.gadgets:hover {
+    font-size: larger;
+    color: orange;
+    background-color: rgb(44, 44, 44);
+}
+
+/* search bar starts here */
+.search {
+    width: 580px;
+    height: 80px;
+    padding-top: 15px;
+}
+
+.search-input {
+    background-color: bisque;
+    border: none;
+    width: 540px;
+    height: 45px;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    padding: 10px;
+    outline: none;
+}
+
+.search-div-modifi {
+    background-color: bisque;
+    border: none;
+    height: 45px;
+    width: 50px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    cursor: pointer;
+}
+
+/* gift box starts here */
+.gift-box, .cart-box, .order-box, .account-box {
+    height: 80px;
+    width: 170px;
+    margin-left: 29px;
+    border-radius: 25px;
+    transition: 500ms;
+    align-items: center;
+    cursor: pointer;
+}
+
+.gift-box:hover, .cart-box:hover, .order-box:hover, .account-box:hover {
+    color: orange;
+    background-color: rgb(44, 44, 44);
+}
+
+.gift-logo-box, .cart-logo, .order-logo, .account-logo {
+    margin-left: 15px;
+    padding-top: 20px;
+}
+
+.gift-text, .cart-text, .order-text, .account-text {
+    margin-left: 10px;
+    margin-top: 13px;
+}
+/* nav-bar ends here */
+
+/* menu-bar starts here */
+.menu-bar-main-div {
+    background-color: rgb(0, 0, 0);
+    color: whitesmoke;
+    height: 45px;
+    margin: 0 25px 10px 25px;
+    border-radius: 16px;
+    justify-content: space-around;
+}
+
+.common-menu-bar {
+    height: 45px;
+    width: 147px;
+    border-radius: 16px;
+    text-align: center;
+    font-size: small;
+    transition: 500ms;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.common-menu-bar:hover {
+    color: orange;
+    background-color: rgb(44, 44, 44);
+    font-size: medium;
+}
+
+.text-middle {
+    margin: 0;
+}
+/* menu-bar ends here */
+
+/* carousel & poster starts here */
+.carousel-poster {
+    margin: 30px 65px;
+    justify-content: space-between;
+}
+
+#carouselExampleCaptions {
+    width: 965px;
+    height: 500px;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.carousel-inner, .carousel-item, .carousel-item img {
+    height: 500px;
+    border-radius: 25px;
+}
+
+.carousel-item img {
+    object-fit: cover;
+}
+
+.poster {
+    display: flex;
+    flex-direction: column;
+    margin-left: 25px;
+}
+
+.poster-1, .poster-2 {
+    height: 280px;
+    width: 350px;
+    border-radius: 25px;
+    object-fit: cover;
+}
+
+.poster-1 {
+    margin-bottom: 25px;
+}
+/* carousel & poster ends here */
+
+/* card section starts here */
+.card-main-box {
+    margin-top: 80px;
+    justify-content: center;
+    gap: 20px;
+}
+
+.spacer {
+    width: 100px;
+}
+
+.card-box-1, .card-box-2, .card-box-3, .card-box-4 {
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0px 0px 2px rgb(202, 200, 200);
+    transition: 500ms;
+    width: 200px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.card-box-hover:hover {
+    background-color: rgb(44, 44, 44);
+    color: orange;
+    box-shadow: 0px 0px 15px rgb(0, 0, 0);
+    transform: translateY(-5px);
+}
+
+.card-logo {
+    margin-right: 10px;
+}
+
+.card-text h5 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.card-text span {
+    font-size: 0.9rem;
+    color: #666;
+}
+/* card section ends here */
+
+/* categories heading starts here*/
+.categories-heading {
+    text-align: center;
+    margin: 3rem;
+}
+
+.categories-heading h4 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.categories-heading span {
+    color: #666;
+}
+/* categories heading ends here*/
+
+/* categories menu starts here */
+.cat-main-box {
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.common {
+    height: 177px;
+    width: 165px;
+    background-color: rgb(236, 236, 240);
+    padding: 10px;
+    margin: 15px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 500ms;
+}
+
+.cat-hover:hover {
+    background-color: rgb(255, 166, 0);
+    color: white;
+    box-shadow: 0px 0px 15px rgb(0, 0, 0);
+    transform: scale(1.05);
+}
+
+.fit {
+    margin-top: 10px;
+    text-align: center;
+}
+/* categories menu ends here */
+
+/* ready for order starts here */
+.ready-for-order {
+    text-align: center;
+    margin: 50px 0;
+    color: #333;
+}
+
+.poster-div {
+    justify-content: center;
+    gap: 40px;
+    margin: 40px 0;
+}
+
+.ss-1, .ss-2 {
+    width: 686px;
+    height: 313px;
+    border-radius: 25px;
+    object-fit: cover;
+}
+/* ready for order ends here */
+
+/* brands logo starts here */
+.logo-brands-main-box {
+    margin: 3rem auto;
+    justify-content: center;
+    gap: 50px;
+}
+
+.common-brands {
+    width: 100px;
+    height: 35px;
+    text-align: center;
+    padding: 10px 20px;
+    border-radius: 25px;
+    background-color: #f0f0f0;
+    transition: 500ms;
+    cursor: pointer;
+}
+
+.common-brands:hover {
+    background-color: orange;
+    color: white;
+}
+/* brands logo ends here */
+
+/* hr starts here */
+.hr-style {
+    width: 50%;
+    margin: 3rem auto;
+    border: 1px solid #ddd;
+}
+/* hr ends here */
+
+/* paragraph starts here */
+.heading-text {
+    margin: 60px 65px 0 65px;
+    color: #333;
+}
+
+.paragraph-text {
+    margin: 10px 65px;
+    text-align: justify;
+    line-height: 1.6;
+    color: #555;
+}
+/* paragraph ends here */
+
+/* footer starts here */
+.footer-1 {
+    height: auto;
+    background-color: #221F1F;
+    padding: 40px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer-header, .footer-header-2, .footer-header-3 {
+    width: 250px;
+    margin-bottom: 30px;
+}
+
+.org-color, .org-color-2 {
+    color: orange;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.support-ftr {
+    margin-left: 0;
+}
+
+.phn-footer {
+    width: 200px;
+    color: rgb(255, 166, 0);
+    border: 2px solid orange;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 25px;
+    transition: 500ms;
+    text-align: center;
+    cursor: pointer;
+}
+
+.phn-footer:hover {
+    border: white;
+    color: rgb(255, 255, 255);
+    background-color: rgb(155, 153, 153);
+}
+
+.social-media {
+    margin: 30px 0 0 0;
+    gap: 15px;
+}
+
+.facebook-footer {
+    color: white;
+}
+
+.time-for-social-media {
+    transition: 500ms;
+    cursor: pointer;
+}
+
+.social-media-hover:hover {
+    color: orange;
+}
+
+.footer-2 {
+    color: white;
+    font-size: small;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.margining-top {
+    margin-top: 15px;
+}
+
+.margin-top-top {
+    margin-top: 20px;
+}
+
+.gmail {
+    text-decoration: none;
+    color: white;
+}
+
+.gmail:hover {
+    color: orange;
+}
+/* footer ends here */
+
+.last-footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 13px;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .carousel-poster {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    #carouselExampleCaptions {
+        width: 100%;
+        max-width: 965px;
+    }
+    
+    .poster {
+        flex-direction: row;
+        margin-top: 30px;
+        gap: 25px;
+    }
+    
+    .poster-1, .poster-2 {
+        width: 350px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-bar {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 15px;
+    }
+    
+    .search {
+        order: 3;
+        width: 100%;
+        margin-top: 15px;
+    }
+    
+    .gift-box, .cart-box, .order-box, .account-box {
+        margin: 5px;
+        width: 150px;
+    }
+    
+    .menu-bar-main-div {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+    }
+    
+    .common-menu-bar {
+        width: 120px;
+        height: 40px;
+        margin: 5px;
+    }
+    
+    .poster-div {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .ss-1, .ss-2 {
+        width: 100%;
+        max-width: 686px;
+    }
+    
+    .footer-1 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .footer-header, .footer-header-2, .footer-header-3 {
+        width: 100%;
+    }
+}
